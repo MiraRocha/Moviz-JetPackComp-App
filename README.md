@@ -75,3 +75,7 @@ data class Movie(
 2.  **Configuração:** Insira a sua chave nos pedidos do `ApiService` ou `ViewModel`.
 3.  **Permissões:** O projeto já inclui a permissão de `INTERNET` no `AndroidManifest.xml`.
 4.  **Imagens:** As URLs das imagens do TMDb seguem o padrão: `https://image.tmdb.org/t/p/w500/{poster_path}`.
+
+
+<img width="506" height="927" alt="Captura de ecrã 2026-04-17 095227" src="https://github.com/user-attachments/assets/ed9346cb-aea5-4409-a286-dcb8a11fb8ee" />
+<img width="500" height="935" alt="Captura de ecrã 2026-04-17 095242" src="https://github.com/user-attachments/assets/7051d236-c22c-4dd0-9505-892d65f381ce" />
